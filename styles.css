@@ -93,6 +93,12 @@ p{
     flex-wrap: wrap;
 
 }
+#about{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
 
 .about-col-1{
     flex-basis: 35%;
@@ -164,9 +170,13 @@ p{
     display: block;
 }
 #skills {
-    height: 0;
-    text-align: center;
-    margin:100px 200px 200px 300px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    font-size: 50px;
+    flex-direction: column;
+    padding-top: 60px;
     
 
 }
@@ -235,8 +245,13 @@ h3 {
     }
     #projects {
   padding: 40px;
-  
   text-align: center;
+  align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    font-size: 20px;
+    flex-direction: column;
 }
 
 #projects h2 {
